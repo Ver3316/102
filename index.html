@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>102宿舍回忆录</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">花猪学院</h1>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#time-machine" class="nav-link active" data-section="time-machine">时光机</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#challenge" class="nav-link" data-section="challenge">默契挑战</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#memorybook" class="nav-link" data-section="memorybook">毕业纪念册</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 主内容区域 -->
+    <main class="main-content">
+        <!-- 时光机板块 -->
+        <section id="time-machine" class="section active">
+            <div class="container">
+                <h2 class="section-title">13-102</h2>
+                
+                <!-- 舍友档案卡 -->
+                <div class="roommate-cards">
+                    <h3 class="subsection-title">舍友档案卡</h3>
+                    <div class="cards-container">
+                        <div class="card" data-roommate="1">
+                            <div class="card-header">
+                                <div class="photo-placeholder">
+                                    <img src="1.jpg" alt="陈总" class="avatar-img">
+                                </div>
+                                <h4 class="nickname">陈总</h4>
+                            </div>
+                            <div class="card-content">
+                                <p class="skill">功臣号操作手</p>
+                                <p class="story">单挑对面五条狗</p>
+                            </div>
+                            <div class="sticker">😂</div>
+                        </div>
+                        
+                        <div class="card" data-roommate="2">
+                            <div class="card-header">
+                                <div class="photo-placeholder">
+                                    <img src="2.jpg" alt="科长" class="avatar-img">
+                                </div>
+                                <h4 class="nickname">科长</h4>
+                            </div>
+                            <div class="card-content">
+                                <p class="skill">黏土仙人</p>
+                                <p class="story">黏土大赛喜提亚军</p>
+                            </div>
+                            <div class="sticker">📚</div>
+                        </div>
+                        
+                        <div class="card" data-roommate="3">
+                            <div class="card-header">
+                                <div class="photo-placeholder">
+                                    <img src="3.jpg" alt="Faker" class="avatar-img">
+                                </div>
+                                <h4 class="nickname">Faker</h4>
+                            </div>
+                            <div class="card-content">
+                                <p class="skill">上课松弛</p>
+                                <p class="story">半夜睡觉把室友当敌人喊</p>
+                            </div>
+                            <div class="sticker">🎮</div>
+                        </div>
+                        
+                        <div class="card" data-roommate="4">
+                            <div class="card-header">
+                                <div class="photo-placeholder">
+                                    <img src="4.png" alt="白胖胖" class="avatar-img">
+                                </div>
+                                <h4 class="nickname">白胖胖</h4>
+                            </div>
+                            <div class="card-content">
+                                <p class="skill">去不去外面吃饭</p>
+                                <p class="story">泡球馆</p>
+                            </div>
+                            <div class="sticker">🍜</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 宿舍日常图鉴 -->
+                <div class="daily-life">
+                    <h3 class="subsection-title">宿舍日常图鉴</h3>
+                    <div class="life-container">
+                        <div class="life-item">
+                            <div class="comic-placeholder">🍚</div>
+                            <h4>干饭时刻</h4>
+                            <p>钉地板</p>
+                        </div>
+                        <div class="life-item">
+                            <div class="comic-placeholder">📖</div>
+                            <h4>期末渡劫</h4>
+                            <p>通宵复习，咖啡当水喝，互相提问</p>
+                        </div>
+                        <div class="life-item">
+                            <div class="comic-placeholder">💬</div>
+                            <h4>卧谈会名场面</h4>
+                            <p>深夜话题从明天吃啥到人生理想</p>
+                        </div>
+                        <div class="life-item">
+                            <div class="comic-placeholder">🎮</div>
+                            <h4>游戏之夜</h4>
+                            <p>组队开黑</p>
+                        </div>
+                    </div>
+                    <div class="temperature-widget">
+                        <div class="temp-display">
+                            <span class="temp-value">今日有课</span>
+                            <span class="temp-desc">适合躺平追剧</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 校园打卡地图 -->
+                <div class="campus-map">
+                    <h3 class="subsection-title">校园打卡地图</h3>
+                    <div class="map-container">
+                        <div class="map-placeholder">🗺️</div>
+                        <div class="map-markers">
+                            <div class="marker" data-location="图书馆">📚</div>
+                            <div class="marker" data-location="食堂">🍽️</div>
+                            <div class="marker" data-location="操场">🏃</div>
+                            <div class="marker" data-location="教学楼">🏫</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 默契挑战板块 -->
+        <section id="challenge" class="section">
+            <div class="container">
+                <h2 class="section-title">宿舍默契大挑战</h2>
+                
+                <!-- 测试题 -->
+                <div class="quiz-section">
+                    <h3 class="subsection-title">默契测试题</h3>
+                    <div class="quiz-container">
+                        <div class="quiz-item" data-question="1">
+                            <p class="question">1. 谁是功臣号操作手？</p>
+                            <div class="options">
+                                <button class="option" data-correct="true">陈总</button>
+                                <button class="option" data-correct="false">科长</button>
+                                <button class="option" data-correct="false">Faker</button>
+                                <button class="option" data-correct="false">白胖胖</button>
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-item" data-question="2">
+                            <p class="question">2. 谁是黏土仙人？</p>
+                            <div class="options">
+                                <button class="option" data-correct="false">陈总</button>
+                                <button class="option" data-correct="true">科长</button>
+                                <button class="option" data-correct="false">Faker</button>
+                                <button class="option" data-correct="false">白胖胖</button>
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-item" data-question="3">
+                            <p class="question">3. 谁上课松弛？</p>
+                            <div class="options">
+                                <button class="option" data-correct="false">陈总</button>
+                                <button class="option" data-correct="false">科长</button>
+                                <button class="option" data-correct="true">Faker</button>
+                                <button class="option" data-correct="false">白胖胖</button>
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-item" data-question="4">
+                            <p class="question">4. 谁去不去外面吃饭？</p>
+                            <div class="options">
+                                <button class="option" data-correct="false">陈总</button>
+                                <button class="option" data-correct="false">科长</button>
+                                <button class="option" data-correct="false">Faker</button>
+                                <button class="option" data-correct="true">白胖胖</button>
+                            </div>
+                        </div>
+                        
+                        <div class="quiz-item" data-question="5">
+                            <p class="question">5. 谁泡球馆？</p>
+                            <div class="options">
+                                <button class="option" data-correct="false">陈总</button>
+                                <button class="option" data-correct="false">科长</button>
+                                <button class="option" data-correct="false">Faker</button>
+                                <button class="option" data-correct="true">白胖胖</button>
+                            </div>
+                        </div>
+                        
+                        <div class="score-display">
+                            <span>得分：</span>
+                            <span class="score">0</span>
+                            <span>/5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 舍友猜猜猜 -->
+                <div class="guess-section">
+                    <h3 class="subsection-title">你猜</h3>
+                    <div class="guess-container">
+                        <div class="guess-item">
+                            <div class="partial-photo">👂</div>
+                            <p>这是谁？</p>
+                            <div class="guess-options">
+                                <button class="guess-option" data-correct="true">陈总</button>
+                                <button class="guess-option" data-correct="false">科长</button>
+                                <button class="guess-option" data-correct="false">Faker</button>
+                                <button class="guess-option" data-correct="false">白胖胖</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 宿舍黑历史墙 -->
+                <div class="black-history">
+                    <h3 class="subsection-title">历史墙</h3>
+                    <div class="history-container">
+                        <div class="history-item">
+                            <div class="history-photo">😴</div>
+                            <p class="history-caption">食堂餐</p>
+                            <button class="roast-btn">我要吐槽</button>
+                        </div>
+                        <div class="history-item">
+                            <div class="history-photo">🍜</div>
+                            <p class="history-caption">食堂餐</p>
+                            <button class="roast-btn">我要吐槽</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 毕业纪念册板块 -->
+        <section id="memorybook" class="section">
+            <div class="container">
+                <h2 class="section-title">毕业季宿舍纪念册</h2>
+                
+                <!-- 时光轴 -->
+                <div class="timeline-section">
+                    <h3 class="subsection-title">我们的时光轴</h3>
+                    <div class="timeline">
+                        <div class="timeline-item" data-year="2020">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>2024.09 - 入学</h4>
+                                <p>作为陌生人第一次见面</p>
+                                <div class="timeline-photo">📸</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-year="2025">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>2025.04 - 第一次聚餐</h4>
+                                <p>我吃我吃我吃吃吃</p>
+                                <div class="timeline-photo">📸</div>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-year="2025">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>2025-11 - 毕业</h4>
+                                <p>各奔东西</p>
+                                <div class="timeline-photo">📸</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 留言便利贴墙 -->
+                <div class="message-wall">
+                    <h3 class="subsection-title">圣经</h3>
+                    <div class="sticky-notes">
+                        <div class="sticky-note" style="transform: rotate(-2deg);">
+                            <p>1111</p>
+                        </div>
+                        <div class="sticky-note" style="transform: rotate(3deg);">
+                            <p>1111</p>
+                        </div>
+                        <div class="sticky-note" style="transform: rotate(-1deg);">
+                            <p>1111</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 未来心愿单 -->
+                <div class="wish-section">
+                    <h3 class="subsection-title">未来心愿单</h3>
+                    <div class="wish-stars">
+                        <div class="wish-star" data-wish="1">⭐</div>
+                        <div class="wish-star" data-wish="2">⭐</div>
+                        <div class="wish-star" data-wish="3">⭐</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 弹出提示框 -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span class="popup-message"></span>
+            <button class="popup-close">×</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
